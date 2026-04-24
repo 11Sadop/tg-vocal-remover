@@ -1,0 +1,4 @@
+audio-separator[cpu]
+python-telegram-bot==21.1
+aiohttp
+python-dotenv
